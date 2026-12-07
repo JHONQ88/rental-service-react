@@ -1,16 +1,58 @@
-# React + Vite
+# Rental Service Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web desarrollada con React y Vite para publicar, buscar, reservar y calificar servicios domiciliarios.
 
-Currently, two official plugins are available:
+## Datos del proyecto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Aprendiz: John Fredy Quiroz Gomez
+- Ficha: 3336184
+- Programa: Tecnólogo en Análisis y Desarrollo de Software
+- Repositorio: https://github.com/JHONQ88/rental-service-react
 
-## React Compiler
+## Requisitos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Node.js 18 o superior
+- npm
 
-## Expanding the Oxlint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```powershell
+cd "C:\Users\USER\Desktop\SENA JHON\rental-service-react"
+npm install
+npm run dev
+```
+
+Abre la dirección que muestra Vite, normalmente:
+
+http://localhost:5173
+
+## Usuarios de prueba
+
+### Cliente
+
+- Correo: `cliente@rental.com`
+- Contraseña: `123456`
+
+### Proveedor
+
+- Correo: `proveedor@rental.com`
+- Contraseña: `123456`
+
+## Funcionalidades
+
+- Inicio de sesión y registro de usuarios.
+- Búsqueda de servicios sin distinguir mayúsculas o tildes.
+- Filtros por categoría, ciudad, precio máximo y calificación.
+- Publicación de servicios domiciliarios.
+- Solicitud y eliminación de reservas.
+- Calificación de servicios y actualización del promedio.
+- Diseño responsive con la paleta principal `#0F172A` y `#3B82F6`.
+
+## Comandos disponibles
+
+```powershell
+npm run dev
+npm run build
+npm run lint
+npm run preview
+```
